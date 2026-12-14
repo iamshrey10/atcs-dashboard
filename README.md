@@ -2,8 +2,6 @@
 
 **Live demo:** https://iamshrey10.github.io/atcs-dashboard
 
-![Dashboard overview](screenshot.png)
-
 A one-page internal tool concept for ASU's Academic Transfer Credit Solutions office. It puts equivalency data quality, clean-up projects and pathway work in one view.
 
 > All data is synthetic. Institutions, staff names and equivalencies are fictional, and nothing connects to ASU systems.
